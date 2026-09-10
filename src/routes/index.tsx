@@ -16,6 +16,10 @@ export const Route = createFileRoute("/")({
         content:
           "TRYNOX helps businesses use AI and automation to save time, capture more opportunities and streamline everyday operations.",
       },
+      {
+        name: "google-site-verification",
+        content: "6fvoIWKTl6LfAFuoKa5SLv1JCgQ69oZxvLoCP644A3s",
+      },
       { property: "og:title", content: "TRYNOX — AI Automation Agency" },
       {
         property: "og:description",
