@@ -25,6 +25,7 @@ export const Route = createFileRoute("/about")({
 const founders = [
   { initial: "T", name: "Tiroyaone Makgolo" },
   { initial: "M", name: "Motheo Mpuisang" },
+  { initial: "T", name: "Tshireletso Moepeng" },
 ];
 
 function About() {
