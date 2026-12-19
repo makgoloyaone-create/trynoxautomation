@@ -40,9 +40,10 @@ function About() {
       <section>
         <Reveal className="mx-auto grid max-w-6xl gap-10 px-5 py-24 md:grid-cols-2">
           <p className="text-base leading-relaxed text-muted-foreground">
-            TRYNOX was founded by Tiroyaone Makgolo and Motheo Mpuisang, two entrepreneurs based in
-            Mahikeng, South Africa, with a single goal: help businesses use modern technology and
-            artificial intelligence to operate more efficiently.
+            TRYNOX was founded by Tiroyaone Makgolo, Motheo Mpuisang and Tshireletso Moepeng.
+            Tshireletso is a young, intelligent and determined young man. Based in Mahikeng, South
+            Africa, the team shares a goal: helping businesses use modern technology and artificial
+            intelligence to operate more efficiently.
           </p>
           <p className="text-base leading-relaxed text-muted-foreground">
             We are a young company with a deliberately high standard. Every project is approached
